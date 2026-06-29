@@ -1,0 +1,124 @@
+canonical_identifier: bkk:krp/KR3ef065/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ef065/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 傷寒審證表
+  identifiers:
+    krp: KR3ef065
+  tags:
+    kr-categories: KR3ef
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ef065.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ef065_000-jc.yaml, hash: 'sha256:6471187d8fb7b98bece59c0eb5f93c69f6edf35efabf2e52d4c76efc64c9e4a2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ef065_000-jc.markers.yaml, hash: 'sha256:48af0749c7e92bc8e7f5508026604bdda59dfe2f79dcb8cbc141f5baadb68ff0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 341
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d3.h1s1
+    span:
+    - front
+    - 341
+    - 694
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 5236
+  label: 太陽
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d5.h1s1
+    span:
+    - body
+    - 5236
+    - 8558
+  label: 陽明
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d6.h1s1
+    span:
+    - body
+    - 8558
+    - 10343
+  label: 少陽
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d7.h1s1
+    span:
+    - body
+    - 10343
+    - 10892
+  label: 太陰
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d8.h1s1
+    span:
+    - body
+    - 10892
+    - 12306
+  label: 少陰
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d9.h1s1
+    span:
+    - body
+    - 12306
+    - 13889
+  label: 厥陰
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d10.h1s1
+    span:
+    - body
+    - 13889
+    - 15750
+  label: 汗下宜忌
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef065_jc_000-d11.h1s1
+    span:
+    - body
+    - 15750
+    - 17129
+  label: 傷寒類證
+  type: section
+  level: 1
+hash: sha256:41791c0d7c907dd4f4006d775dfa6493a60dfea0146c5ecff9ea3574516c5ef5

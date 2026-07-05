@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ef065_000.yaml, hash: 'sha256:be8f8989552f47adad3cffa61457c04a8062923e337d7cb54211533133c06de5'}
+  - {seq: 0, filename: KR3ef065_000.yaml, hash: 'sha256:6471187d8fb7b98bece59c0eb5f93c69f6edf35efabf2e52d4c76efc64c9e4a2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ef065_000.markers.yaml, hash: 'sha256:cbaee59fe1ce6d1582b4f36258136c6c3229a1e4f912cc128f1bd69e3b77350e'}
+  - {seq: 0, role: markers, filename: assets/KR3ef065_000.markers.yaml, hash: 'sha256:a9e9c95e0035d9667b11f72dbe87203301721a6764f2f44fed02e28625db16e7'}
 table_of_contents:
 - ref:
     seq: 0
@@ -121,7 +121,4 @@ table_of_contents:
   label: 傷寒類證
   type: section
   level: 1
-hash: sha256:b81d743db87a5566e0335d333b6b2a7877774c3c29efeb625d1bf9ec3e27587a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:dd69c2a99ee11632bac444b7784869c1d3a21394a3beee7dfd06b2002e5b7760

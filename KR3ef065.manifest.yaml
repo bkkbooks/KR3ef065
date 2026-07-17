@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ef065_000.yaml, hash: 'sha256:a97de91b32efc27807fc149235fcde9d9021660b989c9834529b121572a53aad'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ef065_000.markers.yaml, hash: 'sha256:faf419b8db38ac72b4e13f1ef11dc70002640ff4ed01bb404dd79accb70adea8'}
+  - {seq: 0, role: markers, filename: assets/KR3ef065_000.markers.yaml, hash: 'sha256:516d618031776e02d8262602adc355f3400763e3313a32665c3221b1b9c3112e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -121,7 +121,7 @@ table_of_contents:
   label: 傷寒類證
   type: section
   level: 1
-hash: sha256:d5db00aa4a2456d07618caf56953c10b3306106e6bdde5f7336ed4e9bbadaef4
+hash: sha256:844e48850f2cfa06625c545bc7b9e61b33e8487999834108b97cafe53a641dfb
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
